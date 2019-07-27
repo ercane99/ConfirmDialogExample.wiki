@@ -2,6 +2,13 @@
 
 This .net core web application is the code of the [video in youtube](https://www.youtube.com/watch?v=iMtvys-6whU). 
 
+## Software Info
+    .NET Core v2.2
+
+    OS: Windows 10
+
+    IDE: Visual Studio Community Edition
+
 ## Description 
 
 A student data will be created after user confirmation in ASP.NET CORE Web Application.
